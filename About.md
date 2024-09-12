@@ -1,0 +1,1 @@
+Dark Clue atau Dark Clue Music adalah musisi digital yang di ciptakan dari kepintaran teknologi pada zaman sekarang. Tujuan kami disini sebagai penghibur/menemani hari-hari anda dengan sebuah lagu.
