@@ -12,7 +12,6 @@ Komposer : Suryo DwiJayanto
 
 Kami juga membuat situs web aplikasi :
 1. [Pembuat Lirik](https://darkcluemusic.github.io/lyrics-maker/)
-2. [Musik Lirik](https://darkcluemusic.github.io/music-lyrics-demo/)
 3. [JSON Ke LRC](https://darkcluemusic.github.io/json-to-lrc/)
 
 **DCM Player** adalah sebuah webapp pemutar musik yang kami sediakan untuk memutar musik lirik yang tersimpan secara online.
